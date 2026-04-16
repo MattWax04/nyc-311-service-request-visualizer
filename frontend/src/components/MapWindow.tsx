@@ -9,6 +9,9 @@ const nycBounds: LatLngBoundsExpression = [
   [40.9176, -73.7004],
 ];
 
+const mapboxToken = process.env.REACT_APP_MAPBOX_TOKEN;
+const mapboxStyleUrl = `https://api.mapbox.com/styles/v1/mapbox/cjpn02blt2cw32sqrt9r8e5c3/tiles/256/{z}/{x}/{y}?access_token=${mapboxToken}`;
+
 type Request = {
   id: number;
   latitude: number;
@@ -180,7 +183,7 @@ const MapWindow: React.FC = () => {
       >
         <MapEvents></MapEvents>
         <TileLayer
-          url="https://api.mapbox.com/styles/v1/mapbox/cjpn02blt2cw32sqrt9r8e5c3/tiles/256/{z}/{x}/{y}?access_token=pk.eyJ1IjoibXdheCIsImEiOiJjbW1paDdramwxNHE4MnRwcnBseWlwazZyIn0.0d1j5cpgrnNnlvO9dDxmFg"
+          url={mapboxStyleUrl}
           tileSize={256}
           detectRetina={true}
         />
