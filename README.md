@@ -1,25 +1,18 @@
-# NYC-311
-
 ## NYC 311 Service Requests Visualizer
 
-Thousands of service requests flood the civic departments of New York City daily.
-
-**But how many are getting fixed?**
-
-Civic Operation Analysts delve into the search for answers to that question, as they look through trivial data, work with information that's hard to process, and spend countless hours attempting to analyze a fraction of the work to be completed.
-
-**Our project removes that busywork entirely.**
-
-By creating a visual heatmap of the 5 Boroughs, capable of sorting features and reducing the time it takes for requests to be processed, we can get analysts back to the most important question:
-
-**How can we help New Yorkers?** 
-
+This is a service request visualization platform that helps analysts understand how civic issues are distributed across New York City. By turning large volumes of 311 request data into an interactive heatmap of the five boroughs, the app makes it easier to sort requests, spot patterns, and reduce the time spent processing raw data so teams can focus on improving services for New Yorkers.
 
 ## Developing with Docker
 
 The project is set up as 3 separate docker containers (front end, back end, database).  You will need to [have docker installed](https://www.docker.com/products/docker-desktop/) and set up your development environment so that you can attach to a docker container and develop without having to constantly restart the container.
 
 The Docker project provides a [list of IDEs that have docker extensions](https://www.docker.com/products/ide/)
+
+## Images
+
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/bf65af4a-20b7-4439-b9af-39de9168bde6" />
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/80adeaa0-b263-48f1-9500-0ab7199446d6" />
+<img width="750" height="600" alt="image" src="https://github.com/user-attachments/assets/c5617c57-d7c6-4569-b647-9f342232c31d" />
 
 ## How to Run
 
