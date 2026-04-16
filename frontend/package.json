@@ -1,0 +1,50 @@
+{
+  "name": "nyc-311-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "react-scripts build",
+    "start": "react-scripts start",
+    "test": "jest",
+    "eject": "react-scripts eject",
+    "lint": "eslint src --ext .ts,.tsx",
+    "lint:fix": "eslint src --ext .ts,.tsx --fix"
+  },
+  "devDependencies": {
+    "@types/jest": "^27.5.2",
+    "@types/leaflet": "^1.9.21",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^14.14.41",
+    "@types/react": "^17.0.5",
+    "@types/react-dom": "^17.0.5",
+    "jest": "^27.5.1",
+    "react-scripts": "^5.0.1",
+    "ts-jest": "^27.1.5",
+    "typescript": "^4.3.2"
+  },
+  "dependencies": {
+    "ajv": "^8.12.0",
+    "http-proxy-middleware": "^2.0.6",
+    "leaflet": "^1.9.4",
+    "leaflet.heat": "^0.2.0",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-leaflet": "^3.2.5",
+    "react-leaflet-heatmap-layer-v3": "^3.0.3-beta-1",
+    "react95": "^4.0.0",
+    "reactjs-popup": "^2.0.6",
+    "recharts": "^3.8.0",
+    "styled-components": "^6.3.8"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

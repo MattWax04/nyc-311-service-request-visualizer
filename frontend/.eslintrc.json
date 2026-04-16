@@ -1,0 +1,13 @@
+{
+    "extends": ["react-app"],
+    "rules": {
+        "no-unused-vars": "warn", // Warns about variables that are declared but never used
+        "prefer-const": "warn", // Requires const for variables that are never reassigned
+        "comma-spacing": "warn", // Enforces spacing around commas
+        "curly": "warn", // Requires curly braces for all control statements
+        "camelcase": "warn", // Enforces camelCase naming convention for variables
+        "no-label-var": "warn", // Prevents labels from sharing names with variables
+        "key-spacing": "warn" // Enforces consistent spacing between keys and values in objects
+    }
+ 
+}
